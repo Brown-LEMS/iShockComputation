@@ -3,7 +3,7 @@
 </Compute_Ishock>
 <Sample_Shock Sample_Shock-both="on" Sample_Shock-inside="on" Sample_Shock-res="1">
 </Sample_Shock>
-<io input_contour_extention="_se_tcg.cemv" input_image_extention=".jpg" input_object_dir="/gpfs/data/bkimia/cchien3/test_shock_code/test_toy_example/" input_object_name="101085" num_iter="0" output_extension="_se_tcg.esf" output_shock_folder="/gpfs/data/bkimia/cchien3/test_shock_code/test_toy_example/output/" save_to_object_folder="off">
+<io input_contour_extention="_se_tcg.cemv" input_image_extention=".jpg" input_object_dir="/gpfs/data/bkimia/cchien3/iShockComputation/toy_example_data/" input_object_name="101085" num_iter="0" output_extension="_se_tcg.esf" output_shock_folder="/gpfs/data/bkimia/cchien3/iShockComputation/toy_example_data/" save_to_object_folder="off">
 </io>
 <web_directive categorization_file="categorization.xml" evaluation_file="evaluation.xml" perf_block="perf.xml" print_params_file="params.xml" print_params_only="off" status_block="status.xml">
 </web_directive>
