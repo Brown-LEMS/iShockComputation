@@ -21,7 +21,7 @@ Run the commands below from the repository root.
 
 ### Toy Example
 
-The sample image, contour file (`.cemv`), and configuration file are in `toy_example_data/`. Before running the example, open `toy_example_data/101085.xml` and make sure `input_object_dir` and `output_shock_folder` point to the `toy_example_data/` directory in your checkout. The sample XML contains absolute paths, which may need to be changed. If you use different input files, update `input_object_name`, `input_image_extention`, and `input_contour_extention` to match their names and extensions.
+The sample image, contour file (`.cemv`) (can be generated from both the [Curve-Fragment-Extraction-from-Image](https://github.com/Brown-LEMS/Curve-Fragment-Extraction-from-Image) repo and the [topological-contour-graph-extraction](https://github.com/Brown-LEMS/TCG_Contour_Extraction) repo), and configuration file are in `toy_example_data/`. Before running the example, open `toy_example_data/101085.xml` and make sure `input_object_dir` and `output_shock_folder` point to the `toy_example_data/` directory in your checkout. The sample XML contains absolute paths, which may need to be changed. If you use different input files, update `input_object_name`, `input_image_extention`, and `input_contour_extention` to match their names and extensions.
 
 Run the shock graph code using
 ```bash
@@ -39,7 +39,6 @@ python3 vis/shock_vis_main.py \
   --esf toy_example_data/101085_se_tcg.esf \
   --save doc/shock_overlay.png
 ```
-The example image (left) and resulting shock graph overlay (right) are shown below.
+The resulting shock graph overlay is shown below.
 
-<img src="toy_example_data/101085.jpg" alt="Source image" width="300">
 <img src="doc/shock_overlay.png" alt="Shock graph overlay" width="310">
